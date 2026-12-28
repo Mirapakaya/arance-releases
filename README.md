@@ -53,7 +53,7 @@ Official Android APK releases for **Arance** (`org.phireox.arance`).
 ## Verify download
 
 ```bash
-sha256sum -c Arance_1.0.1_android.apk.sha256
+sha256sum -c Arance_1.0.2_android.apk.sha256
 ```
 
 **Signing certificate SHA-256**: `a8eb5be1b7a91e76e1cccba1a9bc26bd12e4a9f60d51e87d18b0ae5adfbc9d07`
